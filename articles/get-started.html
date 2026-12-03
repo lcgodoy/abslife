@@ -85,12 +85,12 @@
 <p>This vignette demonstrates the core functionalities of the
 <code>abslife</code> package. <code>abslife</code> provides tools for
 estimation of the hazard rate, denoted <span class="math inline">\(\lambda\)</span>, for discrete time-to-event data
-subject to <strong>left-truncation</strong> <span class="citation">(Lautier et al. 2023a)</span>. The package is designed
-so it can additionally handle the following common observational data
-challenges:</p>
+subject to <strong>left-truncation</strong> <span class="citation">(Jackson P. Lautier et al. 2026a)</span>. The package
+is designed so it can additionally handle the following common
+observational data challenges:</p>
 <ul>
-<li><p><strong>+ Right-censoring</strong> <span class="citation">(Lautier et al. 2023b)</span></p></li>
-<li><p><strong>+ Competing risks</strong> <span class="citation">(Lautier et al. 2024)</span></p></li>
+<li><p><strong>+ Right-censoring</strong> <span class="citation">(Lautier et al. 2023)</span></p></li>
+<li><p><strong>+ Competing risks</strong> <span class="citation">(Jackson P. Lautier et al. 2026b)</span></p></li>
 </ul>
 <p>In all cases, asymptotic confidence intervals for the estimated
 hazard rates are readily available. The main function of the package is
@@ -255,8 +255,8 @@ example.</p>
 </h3>
 <p>Finally, <code>abslife</code> can estimate hazards in the presence of
 competing risks. We use the aloans dataset, which contains data on
-consumer automobile loans <span class="citation">(Lautier et al.
-2024)</span>.</p>
+consumer automobile loans <span class="citation">(Jackson P. Lautier et
+al. 2026b)</span>.</p>
 <div class="sourceCode" id="cb15"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/data.html" class="external-link">data</a></span><span class="op">(</span><span class="va">aloans</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">aloans</span><span class="op">)</span></span>
@@ -351,23 +351,23 @@ stratification by event type automatically:</p>
 <h2 class="unnumbered" id="references">References<a class="anchor" aria-label="anchor" href="#references"></a>
 </h2>
 <div id="refs" class="references csl-bib-body hanging-indent">
-<div id="ref-lautier2023estimating" class="csl-entry">
-Lautier, Jackson P., Vladimir Pozdnyakov, and Jun Yan. 2023a.
-<span>“Estimating a Discrete Distribution Subject to Random
-Left-Truncation with an Application to Structured Finance.”</span>
-<em>Econometrics and Statistics</em>, ahead of print. <a href="https://doi.org/10.1016/j.ecosta.2023.05.005" class="external-link">https://doi.org/10.1016/j.ecosta.2023.05.005</a>.
-</div>
 <div id="ref-lautier2023pricing" class="csl-entry">
-Lautier, Jackson P., Vladimir Pozdnyakov, and Jun Yan. 2023b.
+Lautier, Jackson P., Vladimir Pozdnyakov, and Jun Yan. 2023.
 <span>“Pricing Time-to-Event Contingent Cash Flows: <span>A</span>
 Discrete-Time Survival Analysis Approach.”</span> <em>Insurance:
 Mathematics and Economics</em> 110: 53–71. <a href="https://doi.org/10.1016/j.insmatheco.2023.02.003" class="external-link">https://doi.org/10.1016/j.insmatheco.2023.02.003</a>.
 </div>
+<div id="ref-lautier2023estimating" class="csl-entry">
+Lautier, Jackson P., Vladimir Pozdnyakov, and Jun Yan. 2026a.
+<span>“Estimating a Discrete Distribution Subject to Random
+Left-Truncation with an Application to Structured Finance.”</span>
+<em>Econometrics and Statistics</em> 37: 174–98. https://doi.org/<a href="https://doi.org/10.1016/j.ecosta.2023.05.005" class="external-link">https://doi.org/10.1016/j.ecosta.2023.05.005</a>.
+</div>
 <div id="ref-lautier2024convergence" class="csl-entry">
-Lautier, Jackson P, Vladimir Pozdnyakov, and Jun Yan. 2024. <span>“On
+Lautier, Jackson P, Vladimir Pozdnyakov, and Jun Yan. 2026b. <span>“On
 the Convergence of Credit Risk in Current Consumer Automobile
 Loans.”</span> <em>Journal of the Royal Statistical Society Series A:
-Statistics in Society</em>, December, qnae137. <a href="https://doi.org/10.1093/jrsssa/qnae137" class="external-link">https://doi.org/10.1093/jrsssa/qnae137</a>.
+Statistics in Society</em> 189 (1): 196–221. <a href="https://doi.org/10.1093/jrsssa/qnae137" class="external-link">https://doi.org/10.1093/jrsssa/qnae137</a>.
 </div>
 </div>
 </div>

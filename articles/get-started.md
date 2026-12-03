@@ -12,13 +12,13 @@ library(ggplot2) ## optional
 This vignette demonstrates the core functionalities of the `abslife`
 package. `abslife` provides tools for estimation of the hazard rate,
 denoted \\\lambda\\, for discrete time-to-event data subject to
-**left-truncation** (Lautier et al. 2023a). The package is designed so
-it can additionally handle the following common observational data
-challenges:
+**left-truncation** (Jackson P. Lautier et al. 2026a). The package is
+designed so it can additionally handle the following common
+observational data challenges:
 
-- **+ Right-censoring** (Lautier et al. 2023b)
+- **+ Right-censoring** (Lautier et al. 2023)
 
-- **+ Competing risks** (Lautier et al. 2024)
+- **+ Competing risks** (Jackson P. Lautier et al. 2026b)
 
 In all cases, asymptotic confidence intervals for the estimated hazard
 rates are readily available. The main function of the package is the
@@ -231,7 +231,7 @@ ggauto(mbalt_hazard, ci_level = c(.5, .75, .85, .9, .95))
 
 Finally, `abslife` can estimate hazards in the presence of competing
 risks. We use the aloans dataset, which contains data on consumer
-automobile loans (Lautier et al. 2024).
+automobile loans (Jackson P. Lautier et al. 2026b).
 
 ``` r
 
@@ -351,18 +351,18 @@ ggauto(aloans_hazard, ci_level = c(.5, .75, .85, .9, .95)) +
 
 ## References
 
-Lautier, Jackson P., Vladimir Pozdnyakov, and Jun Yan. 2023a.
-“Estimating a Discrete Distribution Subject to Random Left-Truncation
-with an Application to Structured Finance.” *Econometrics and
-Statistics*, ahead of print.
-<https://doi.org/10.1016/j.ecosta.2023.05.005>.
-
-Lautier, Jackson P., Vladimir Pozdnyakov, and Jun Yan. 2023b. “Pricing
+Lautier, Jackson P., Vladimir Pozdnyakov, and Jun Yan. 2023. “Pricing
 Time-to-Event Contingent Cash Flows: A Discrete-Time Survival Analysis
 Approach.” *Insurance: Mathematics and Economics* 110: 53–71.
 <https://doi.org/10.1016/j.insmatheco.2023.02.003>.
 
-Lautier, Jackson P, Vladimir Pozdnyakov, and Jun Yan. 2024. “On the
+Lautier, Jackson P., Vladimir Pozdnyakov, and Jun Yan. 2026a.
+“Estimating a Discrete Distribution Subject to Random Left-Truncation
+with an Application to Structured Finance.” *Econometrics and
+Statistics* 37: 174–98.
+https://doi.org/<https://doi.org/10.1016/j.ecosta.2023.05.005>.
+
+Lautier, Jackson P, Vladimir Pozdnyakov, and Jun Yan. 2026b. “On the
 Convergence of Credit Risk in Current Consumer Automobile Loans.”
 *Journal of the Royal Statistical Society Series A: Statistics in
-Society*, December, qnae137. <https://doi.org/10.1093/jrsssa/qnae137>.
+Society* 189 (1): 196–221. <https://doi.org/10.1093/jrsssa/qnae137>.
