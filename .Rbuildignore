@@ -6,6 +6,7 @@
 setup.R
 ^_pkgdown\.yml$
 ^docs$
+^logos$
 ^pkgdown$
 ^\.github$
 Makefile
