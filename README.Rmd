@@ -18,9 +18,6 @@ knitr::opts_chunk$set(
 [![CRAN status](https://www.r-pkg.org/badges/version/abslife)](https://CRAN.R-project.org/package=abslife)
 <!-- badges: end -->
 
-> Under construction!
-
-The goal of abslife is to ...
 
 ## Installation
 
@@ -30,16 +27,6 @@ You can install the development version of abslife like so:
 remotes::install_github("lcgodoy/abslife")
 ```
 
-## Example
+Check the [get started](https://lcgodoy.me/abslife/articles/get-started.html)
+for how to get started with the package.
 
-```{r example}
-library(abslife)
-```
-
-What is special about using `README.Rmd` instead of just `README.md`? You can
-include R chunks like so:
-
-```{r aloans}
-data(aloans)
-summary(aloans)
-```
