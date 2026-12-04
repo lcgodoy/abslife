@@ -29,5 +29,5 @@ output is a sequence ranging from \eqn{\Delta + 1} to \eqn{\xi} (see
 {Lautier, J. P., Pozdnyakov, V., Yan, J. (2023). Pricing time-to-event
 contingent cash-flows: A discrete-time survival analysis approach.
 \emph{Insurance: Mathematics and Economics}, 110, 53-71.
-\url{https://doi.org/10.1016/j.insmatheco.2023.02.003} }
+\doi{10.1016/j.insmatheco.2023.02.003} }
 }

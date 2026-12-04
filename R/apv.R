@@ -206,7 +206,7 @@ disc_fac <- function(time, int_rate) {
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026). On the convergence of
 ##' credit risk in current consumer automobile loans.  *Journal of the Royal
 ##' Statistical Society Series A: Statistics in Society*, 189 (1), 196-221.
-##' \url{https://doi.org/10.1093/jrsssa/qnae137}}
+##' \doi{10.1093/jrsssa/qnae137}}
 ##'
 ##' @return An object of class `apv`: a one-row `data.frame` with the APV
 ##'   (`APV`), and its standard deviation (`SD`).  Note that [rbind()] can stack
@@ -250,7 +250,7 @@ calculate_apv <- function(x,
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026). On the convergence of
 ##' credit risk in current consumer automobile loans.  *Journal of the Royal
 ##' Statistical Society Series A: Statistics in Society*, 189 (1), 196-221.
-##' \url{https://doi.org/10.1093/jrsssa/qnae137}}
+##' \doi{10.1093/jrsssa/qnae137}}
 ##'
 ##' @return An object of class `irr`: a one-row `data.frame` with the
 ##'   risk-adjusted monthly rate (`monthly_rate`), the annualized rate

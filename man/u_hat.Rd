@@ -36,11 +36,11 @@ al. (2026b) if there is no right-censoring present in the data.
 {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026a). On the convergence of
 credit risk in current consumer automobile loans.  \emph{Journal of the Royal
 Statistical Society Series A: Statistics in Society}, 189 (1), 196-221.
-\url{https://doi.org/10.1093/jrsssa/qnae137}}
+\doi{10.1093/jrsssa/qnae137}}
 
 {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026b). Estimating a discrete
 distribution subject to random left-truncation with an application to
 structured finance. \emph{Econometrics and Statistics}, 37, 174-198.
-\url{https://doi.org/10.1016/j.ecosta.2023.05.005} }
+\doi{10.1016/j.ecosta.2023.05.005} }
 }
 \keyword{internal}

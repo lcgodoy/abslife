@@ -12,7 +12,7 @@
   included to the package.
 
 - The time consuming vignettes are now pre-built with the help of
-  [R.rsp](https://cran.r-project.org/web/packages/R.rsp/index.html).
+  [R.rsp](https://CRAN.R-project.org/package=R.rsp).
 
 - "Under construction" removed from startup message.
 

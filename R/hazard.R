@@ -31,12 +31,12 @@
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2023). Pricing time-to-event
 ##' contingent cash-flows: A discrete-time survival analysis approach.
 ##' *Insurance: Mathematics and Economics*, 110, 53-71.
-##' \url{https://doi.org/10.1016/j.insmatheco.2023.02.003} }
+##' \doi{10.1016/j.insmatheco.2023.02.003} }
 ##' 
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026). Estimating a discrete
 ##' distribution subject to random left-truncation with an application to
 ##' structured finance. *Econometrics and Statistics*, 37, 174-198.
-##' \url{https://doi.org/10.1016/j.ecosta.2023.05.005} }
+##' \doi{10.1016/j.ecosta.2023.05.005} }
 ##' 
 ##' @return A list with two integer vectors: \code{X}, the observable support
 ##'   of the lifetime variable (from \eqn{\Delta + 1} to \eqn{\xi}), and
@@ -76,7 +76,7 @@ retrieve_support <- function(Delta, m, omega,
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2023). Pricing time-to-event
 ##' contingent cash-flows: A discrete-time survival analysis approach.
 ##' *Insurance: Mathematics and Economics*, 110, 53-71.
-##' \url{https://doi.org/10.1016/j.insmatheco.2023.02.003} }
+##' \doi{10.1016/j.insmatheco.2023.02.003} }
 ##'
 ##' @return A numeric vector representing the observed support of the lifetime
 ##'   variable. An empty vector (with a warning) if fewer than two time points
@@ -117,17 +117,17 @@ calc_osup <- function(lifetime, trunc_time) {
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2023). Pricing time-to-event
 ##' contingent cash-flows: A discrete-time survival analysis approach.
 ##' *Insurance: Mathematics and Economics*, 110, 53-71.
-##' \url{https://doi.org/10.1016/j.insmatheco.2023.02.003} }
+##' \doi{10.1016/j.insmatheco.2023.02.003} }
 ##' 
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026a). On the convergence of
 ##' credit risk in current consumer automobile loans.  *Journal of the Royal
 ##' Statistical Society Series A: Statistics in Society*, 189 (1), 196-221.
-##' \url{https://doi.org/10.1093/jrsssa/qnae137}}
+##' \doi{10.1093/jrsssa/qnae137}}
 ##' 
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026b). Estimating a discrete
 ##' distribution subject to random left-truncation with an application to
 ##' structured finance. *Econometrics and Statistics*, 37, 174-198.
-##' \url{https://doi.org/10.1016/j.ecosta.2023.05.005} }
+##' \doi{10.1016/j.ecosta.2023.05.005} }
 ##' 
 ##' @return a scalar probability between 0 and 1
 ##' 
@@ -158,12 +158,12 @@ f_hat <- function(t, lifetime,
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026a). On the convergence of
 ##' credit risk in current consumer automobile loans.  *Journal of the Royal
 ##' Statistical Society Series A: Statistics in Society*, 189 (1), 196-221.
-##' \url{https://doi.org/10.1093/jrsssa/qnae137}}
+##' \doi{10.1093/jrsssa/qnae137}}
 ##' 
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026b). Estimating a discrete
 ##' distribution subject to random left-truncation with an application to
 ##' structured finance. *Econometrics and Statistics*, 37, 174-198.
-##' \url{https://doi.org/10.1016/j.ecosta.2023.05.005} }
+##' \doi{10.1016/j.ecosta.2023.05.005} }
 ##' 
 ##' @return a scalar
 ##' @keywords internal
@@ -199,17 +199,17 @@ u_hat <- function(t,
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2023). Pricing time-to-event
 ##' contingent cash-flows: A discrete-time survival analysis approach.
 ##' *Insurance: Mathematics and Economics*, 110, 53-71.
-##' \url{https://doi.org/10.1016/j.insmatheco.2023.02.003} }
+##' \doi{10.1016/j.insmatheco.2023.02.003} }
 ##' 
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026a). On the convergence of
 ##' credit risk in current consumer automobile loans.  *Journal of the Royal
 ##' Statistical Society Series A: Statistics in Society*, 189 (1), 196-221.
-##' \url{https://doi.org/10.1093/jrsssa/qnae137}}
+##' \doi{10.1093/jrsssa/qnae137}}
 ##' 
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026b). Estimating a discrete
 ##' distribution subject to random left-truncation with an application to
 ##' structured finance. *Econometrics and Statistics*, 37, 174-198.
-##' \url{https://doi.org/10.1016/j.ecosta.2023.05.005} }
+##' \doi{10.1016/j.ecosta.2023.05.005} }
 ##' 
 ##' @keywords internal
 single_t_hazard <- function(t,
@@ -285,7 +285,7 @@ single_t_hazard <- function(t,
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026). On the convergence of
 ##' credit risk in current consumer automobile loans.  *Journal of the Royal
 ##' Statistical Society Series A: Statistics in Society*, 189 (1), 196-221.
-##' \url{https://doi.org/10.1093/jrsssa/qnae137}}
+##' \doi{10.1093/jrsssa/qnae137}}
 ##' 
 ##' @keywords internal
 check_censored <- function(lifetime, censoring_indicator, support_lifetime_rv) {
@@ -351,17 +351,17 @@ check_censored <- function(lifetime, censoring_indicator, support_lifetime_rv) {
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2023). Pricing time-to-event
 ##' contingent cash-flows: A discrete-time survival analysis approach.
 ##' *Insurance: Mathematics and Economics*, 110, 53-71.
-##' \url{https://doi.org/10.1016/j.insmatheco.2023.02.003} }
+##' \doi{10.1016/j.insmatheco.2023.02.003} }
 ##' 
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026a). On the convergence of
 ##' credit risk in current consumer automobile loans.  *Journal of the Royal
 ##' Statistical Society Series A: Statistics in Society*, 189 (1), 196-221.
-##' \url{https://doi.org/10.1093/jrsssa/qnae137}}
+##' \doi{10.1093/jrsssa/qnae137}}
 ##' 
 ##' {Lautier, J. P., Pozdnyakov, V., Yan, J. (2026b). Estimating a discrete
 ##' distribution subject to random left-truncation with an application to
 ##' structured finance. *Econometrics and Statistics*, 37, 174-198.
-##' \url{https://doi.org/10.1016/j.ecosta.2023.05.005} }
+##' \doi{10.1016/j.ecosta.2023.05.005} }
 ##'
 estimate_hazard <- function(lifetime,
                             trunc_time = NULL,

@@ -39,6 +39,6 @@ Depends:
     R (>= 4.1),
     graphics
 LazyData: true
-URL: http://lcgodoy.me/abslife/
+URL: https://lcgodoy.me/abslife/
 VignetteBuilder: knitr, R.rsp
 Config/roxygen2/version: 8.1.1
